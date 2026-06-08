@@ -1,0 +1,15 @@
+{
+  "label": "Llama-3.1-8B-base",
+  "n_examples": 30,
+  "json_valid_rate": 0.9667,
+  "exact_match_rate": 0.3,
+  "field_accuracy": {
+    "customer_name": 0.9667,
+    "product": 0.9,
+    "issue_category": 0.9,
+    "urgency": 0.5333,
+    "summary": 0.4667
+  },
+  "avg_input_tokens": 128.1,
+  "avg_output_tokens": 50.3
+}
